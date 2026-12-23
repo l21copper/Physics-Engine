@@ -1,6 +1,10 @@
 import { draw } from "./render.js";
-export function process(shape, color, startX, startY, endX, endY) {
-	if (shape === "line") {
-		draw(color, startX, startY, endX, endY);
-	} else console.error("Invalid!");
+export function process(shape, color, points) {
+	if (shape === "line") { 
+		draw(color, points[0], points[1]);
+	} else if (shape === "rectangle") {
+		draw(color, points[0], points[1])
+		draw(color, points[0], points[2])
+		draw(color, points[1], points[3])
+	}
 }
