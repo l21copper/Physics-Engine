@@ -1,5 +1,5 @@
 import { draw } from "./render.js";
-export function process(shape, color, points.x, points.y) {
+export function process(shape, color, points) {
 	if (shape === "line") { 
 		draw(color, points[0].x, points[0].y, points[1].x, points[1].y);
 	} else if (shape === "rectangle") {
